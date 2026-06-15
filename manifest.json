@@ -1,0 +1,54 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.17/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.17",
+  "version": "1.0.0",
+  "id": "c0e6f67e-910d-4170-bd44-90bef3b86a4c",
+  "developer": {
+    "name": "Humainly",
+    "websiteUrl": "https://app.staging.humainlyprm.com",
+    "privacyUrl": "https://app.staging.humainlyprm.com/privacy",
+    "termsOfUseUrl": "https://app.staging.humainlyprm.com/terms"
+  },
+  "name": {
+    "short": "Ask Humainly",
+    "full": "Ask Humainly for Microsoft Teams"
+  },
+  "description": {
+    "short": "Ask sales questions, get instant answers",
+    "full": "Get pipeline insights, deal status and sales analytics directly in Microsoft Teams powered by Ask Humainly."
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "accentColor": "#185FA5",
+  "bots": [
+    {
+      "botId": "c0e6f67e-910d-4170-bd44-90bef3b86a4c",
+      "scopes": ["personal", "team", "groupChat"],
+      "isNotificationOnly": false,
+      "commandLists": [
+        {
+          "scopes": ["personal", "team", "groupChat"],
+          "commands": [
+            { "title": "Focus brief",   "description": "What should I focus on today?" },
+            { "title": "Pipeline",      "description": "Show me my pipeline" },
+            { "title": "Deals at risk", "description": "Which deals are at risk this month?" },
+            { "title": "Top reps",      "description": "Who are the top performing reps this quarter?" },
+            { "title": "Help",          "description": "What can you help me with?" }
+          ]
+        }
+      ]
+    }
+  ],
+  "permissions": ["identity", "messageTeamMembers"],
+  "validDomains": [
+    "api.staging.humainlyprm.com",
+    "app.staging.humainlyprm.com",
+    "humainly-teams-bot.azurewebsites.net",
+    "token.botframework.com",
+    "login.microsoftonline.com",
+    "*.ngrok-free.app",
+    "*.ngrok.io"
+  ]
+}
